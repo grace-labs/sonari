@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonari — Licencias / Licenses</title>
+  <link rel="icon" type="image/png" href="icono_sonari_512.png">
+  <style>
+    :root {
+      --bg: #0B0D12;
+      --bg-glow: rgba(214, 168, 92, 0.10);
+      --card: #14171F;
+      --surface-alt: #1D222D;
+      --ink: #F5F7FA;
+      --muted: #94A0B4;
+      --gold: #D6A85C;
+      --accent: #3B82F6;
+      --border: #262C38;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #FAFAFA;
+        --bg-glow: rgba(37, 99, 235, 0.05);
+        --card: #FFFFFF;
+        --surface-alt: #F3F5F9;
+        --ink: #111318;
+        --muted: #6B7280;
+        --gold: #A87E36;
+        --accent: #2563EB;
+        --border: #E5E7EB;
+        --shadow: 0 8px 24px rgba(17, 19, 24, 0.06);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at 50% 0%, var(--bg-glow), transparent 55%), var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 56px; }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand img { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--border); display: block; }
+    .lang { display: flex; gap: 8px; }
+    .lang button { border: 1px solid var(--border); background: var(--card); color: var(--ink); padding: 6px 14px; border-radius: 999px; cursor: pointer; font-weight: 600; font-size: 0.9rem; }
+    .lang button.active { background: var(--accent); color: #FFFFFF; border-color: var(--accent); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 28px; box-shadow: var(--shadow); }
+    h1 { margin: 0 0 12px; font-size: 1.7rem; letter-spacing: -0.02em; }
+    h2 { margin-top: 22px; font-size: 1.12rem; color: var(--gold); }
+    a { color: var(--accent); }
+    code { background: var(--surface-alt); padding: 2px 6px; border-radius: 6px; font-size: 0.9em; }
+    .notice { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; font-family: ui-monospace, Consolas, monospace; font-size: 0.92rem; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="index.html">
+        <img src="icono_sonari_512.png" alt="Sonari">
+        <span>Sonari</span>
+      </a>
+      <div class="lang">
+        <button id="btn-es" class="active" onclick="setLang('es')">Español</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <div class="card" id="es">
+      <h1>Licencias y avisos legales</h1>
+
+      <h2>Lector de partituras (homr)</h2>
+      <div class="notice">Uses homr (https://github.com/liebharc/homr), licensed under AGPL-3.0</div>
+      <p>Sonari utiliza la biblioteca <code>homr</code> como módulo independiente conforme al permiso adicional de la sección 7 de su licencia (<code>LICENSE_EXCEPTION.md</code>). El código fuente correspondiente de <code>homr/</code> utilizado por esta aplicación está disponible públicamente bajo AGPL-3.0 en:<br>
+      <a href="https://github.com/grace-labs/sonari/tree/main/homr">https://github.com/grace-labs/sonari/tree/main/homr</a></p>
+
+      <h2>Modelos de reconocimiento musical</h2>
+      <p>Modelos basados en los pesos de <code>homr</code> (optimizados mediante cuantización FP16/INT8) y licenciados bajo <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)</a>.</p>
+
+      <h2>Sonido de piano</h2>
+      <p>Salamander Grand Piano por Alexander Holm, licenciado bajo <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 (CC BY 3.0)</a>.</p>
+
+      <h2>Biblioteca de partituras incluidas</h2>
+      <p>Obras clásicas de dominio público. Las transcripciones de Erik Satie (<em>Gymnopédie N.º 1</em>), Frédéric Chopin (<em>Preludio Op. 28 N.º 4</em> y <em>Vals Op. 69 N.º 2</em>) y Robert Schumann (<em>Ensueño / Träumerei Op. 15 N.º 7</em>) fueron adaptadas de <a href="https://www.mutopiaproject.org/">The Mutopia Project</a> bajo dedicación al dominio público <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a>.</p>
+
+      <h2>Exportación de audio y bibliotecas de la app</h2>
+      <p>Codificación de audio MP3 en el dispositivo mediante <code>glint_audio_pure</code> (licencia MIT). El detalle completo de los paquetes de Flutter y Dart utilizados puede consultarse dentro de la app en <strong>Configuración → Acerca de la app y licencias</strong>.</p>
+    </div>
+
+    <div class="card hidden" id="en">
+      <h1>Open-Source Licenses &amp; Credits</h1>
+
+      <h2>Sheet Music Reader (homr)</h2>
+      <div class="notice">Uses homr (https://github.com/liebharc/homr), licensed under AGPL-3.0</div>
+      <p>Sonari uses the <code>homr</code> library combined as an independent module under its Section 7 additional permission (<code>LICENSE_EXCEPTION.md</code>). The Corresponding Source of the <code>homr/</code> library used in this application is publicly available under AGPL-3.0 at:<br>
+      <a href="https://github.com/grace-labs/sonari/tree/main/homr">https://github.com/grace-labs/sonari/tree/main/homr</a></p>
+
+      <h2>Optical Music Recognition Models</h2>
+      <p>Adapted from <code>homr</code> model weights via FP16/INT8 quantization, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)</a>.</p>
+
+      <h2>Piano Samples</h2>
+      <p>Salamander Grand Piano by Alexander Holm, licensed under <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 (CC BY 3.0)</a>.</p>
+
+      <h2>Built-in Sheet Music Library</h2>
+      <p>Public-domain classical works. Transcriptions of Erik Satie (<em>Gymnopédie No. 1</em>), Frédéric Chopin (<em>Prelude Op. 28 No. 4</em> and <em>Waltz Op. 69 No. 2</em>), and Robert Schumann (<em>Träumerei Op. 15 No. 7</em>) are adapted from <a href="https://www.mutopiaproject.org/">The Mutopia Project</a> under the <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a> Public Domain Dedication.</p>
+
+      <h2>Audio Export &amp; App Dependencies</h2>
+      <p>On-device MP3 encoding powered by <code>glint_audio_pure</code> (MIT License). Full open-source notices for Flutter and Dart packages can be viewed inside the app under <strong>Settings → About &amp; licenses</strong>.</p>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('es').classList.toggle('hidden', lang !== 'es');
+      document.getElementById('en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang;
+    }
+    if (location.hash === '#en' || (!location.hash && navigator.language.startsWith('en'))) setLang('en');
+  </script>
+</body>
+</html>

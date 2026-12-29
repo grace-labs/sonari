@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonari — Política de privacidad / Privacy Policy</title>
+  <link rel="icon" type="image/png" href="icono_sonari_512.png">
+  <style>
+    :root {
+      --bg: #0B0D12;
+      --bg-glow: rgba(214, 168, 92, 0.10);
+      --card: #14171F;
+      --ink: #F5F7FA;
+      --muted: #94A0B4;
+      --gold: #D6A85C;
+      --accent: #3B82F6;
+      --mint-bg: rgba(16, 185, 129, 0.14);
+      --mint-ink: #6EE7B7;
+      --border: #262C38;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #FAFAFA;
+        --bg-glow: rgba(37, 99, 235, 0.05);
+        --card: #FFFFFF;
+        --ink: #111318;
+        --muted: #6B7280;
+        --gold: #A87E36;
+        --accent: #2563EB;
+        --mint-bg: #ECFDF5;
+        --mint-ink: #065F46;
+        --border: #E5E7EB;
+        --shadow: 0 8px 24px rgba(17, 19, 24, 0.06);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at 50% 0%, var(--bg-glow), transparent 55%), var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 56px; }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand img { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--border); display: block; }
+    .lang { display: flex; gap: 8px; }
+    .lang button { border: 1px solid var(--border); background: var(--card); color: var(--ink); padding: 6px 14px; border-radius: 999px; cursor: pointer; font-weight: 600; font-size: 0.9rem; }
+    .lang button.active { background: var(--accent); color: #FFFFFF; border-color: var(--accent); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 28px; box-shadow: var(--shadow); }
+    .badge { background: var(--mint-bg); color: var(--mint-ink); padding: 11px 14px; border-radius: 12px; font-weight: 600; margin-bottom: 20px; }
+    h1 { margin: 0 0 6px; font-size: 1.7rem; letter-spacing: -0.02em; }
+    h2 { margin-top: 22px; font-size: 1.12rem; color: var(--gold); }
+    a { color: var(--accent); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 18px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="index.html">
+        <img src="icono_sonari_512.png" alt="Sonari">
+        <span>Sonari</span>
+      </a>
+      <div class="lang">
+        <button id="btn-es" class="active" onclick="setLang('es')">Español</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <div class="card" id="es">
+      <h1>Política de privacidad</h1>
+      <div class="meta">Última actualización: diciembre de 2026</div>
+      <div class="badge">Tus fotos y partituras nunca salen de tu teléfono · Procesamiento 100 % local.</div>
+
+      <h2>1. Información que no recopilamos</h2>
+      <p>Sonari funciona sin conexión a internet para escanear, leer, editar y reproducir partituras. No pedimos registro ni cuentas de usuario, y no recopilamos nombres reales, correos electrónicos, ubicación, identificadores de dispositivo ni datos personales.</p>
+
+      <h2>2. Cámara, galería y archivos PDF</h2>
+      <p>Cuando tomas una foto de una partitura o seleccionas una imagen o PDF desde tu dispositivo, la revisión de calidad de imagen y el reconocimiento óptico musical se ejecutan exclusivamente dentro de tu propio teléfono o tablet. Tus imágenes, PDFs y partituras nunca se suben a servidores externos ni se comparten con terceros.</p>
+
+      <h2>3. Almacenamiento local y archivos exportados</h2>
+      <p>De forma opcional, puedes escribir un nombre para el saludo inicial, elegir el tema (oscuro o claro), ajustar el teclado y guardar tus partituras escaneadas, correcciones y racha de práctica. Toda esta información permanece únicamente en la memoria local de tu dispositivo. Cuando exportas una obra a audio (MP3 o WAV), MIDI o MusicXML, el archivo se genera localmente en tu teléfono y solo se guarda o comparte con el destino que tú elijas.</p>
+
+      <h2>4. Sin anuncios ni rastreo · Compra única en Google Play</h2>
+      <p>Sonari no muestra publicidad, no incluye SDKs de analítica ni seguimiento y no comparte datos con terceros. Únicamente se utiliza conexión a internet con Google Play si decides desbloquear o restaurar <strong>Sonari Pro</strong> mediante un único pago para siempre (sin suscripciones); el cobro lo procesa directamente Google Play y Sonari nunca accede ni almacena datos de pago.</p>
+
+      <h2>5. Eliminación de datos</h2>
+      <p>Puedes borrar cualquier partitura escaneada dentro de la app en cualquier momento. Al desinstalar Sonari se eliminan de forma permanente todas las partituras, ediciones y preferencias guardadas en el dispositivo.</p>
+
+      <h2>6. Contacto</h2>
+      <p>Si tienes preguntas sobre esta política de privacidad, escríbenos a <a href="mailto:sonari.app@gmail.com">sonari.app@gmail.com</a>.</p>
+    </div>
+
+    <div class="card hidden" id="en">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Last updated: December 2026</div>
+      <div class="badge">Your photos and sheet music never leave your device · 100% local processing.</div>
+
+      <h2>1. Information We Do Not Collect</h2>
+      <p>Sonari works offline to scan, read, edit, and play sheet music. We do not require accounts or sign-in, and we do not collect real names, email addresses, location data, device identifiers, or any personal information.</p>
+
+      <h2>2. Camera, Photos, and PDF Files</h2>
+      <p>When you take a photo of sheet music or select an image or PDF from your device, image quality checks and optical music recognition run strictly on your own phone or tablet. Your photos, PDFs, and scores are never uploaded to external servers or shared with third parties.</p>
+
+      <h2>3. Local Storage and Exported Files</h2>
+      <p>You may optionally enter a name for the welcome greeting, choose dark or light mode, customize keyboard settings, and save scanned scores, edits, and practice streaks. All of this data stays solely in local storage on your device. When you export a score to audio (MP3 or WAV), MIDI, or MusicXML, the file is generated locally on your device and only saved or shared to the destination you explicitly choose.</p>
+
+      <h2>4. No Ads or Tracking · One-Time Purchase via Google Play</h2>
+      <p>Sonari contains no advertising, no third-party analytics or tracking SDKs, and shares no data with third parties. An internet connection with Google Play is only used if you choose to unlock or restore <strong>Sonari Pro</strong> as a single one-time purchase (with no subscriptions); payments are processed directly by Google Play and Sonari never sees or stores payment details.</p>
+
+      <h2>5. Data Deletion</h2>
+      <p>You can delete any scanned score inside the app at any time. Uninstalling Sonari permanently removes all saved scores, edits, and preferences from your device.</p>
+
+      <h2>6. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:sonari.app@gmail.com">sonari.app@gmail.com</a>.</p>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('es').classList.toggle('hidden', lang !== 'es');
+      document.getElementById('en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang;
+    }
+    if (location.hash === '#en' || (!location.hash && navigator.language.startsWith('en'))) setLang('en');
+  </script>
+</body>
+</html>
